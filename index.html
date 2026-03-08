@@ -1,0 +1,54 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Antarctic Drift | Iceberg Flight</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <div class="sky-glow"></div>
+    <div class="vignette"></div>
+
+    <div class="ui-shell">
+      <header class="hud-bar panel">
+        <div>
+          <p class="eyebrow">Antarctic Ice Intelligence</p>
+          <h1>Antarctic Drift</h1>
+        </div>
+        <div class="hud-actions">
+          <label class="toggle-pill">
+            <input id="overlayToggle" type="checkbox" checked />
+            <span>Satellite analysis</span>
+          </label>
+          <div class="preset-row" id="presetRow"></div>
+        </div>
+      </header>
+
+      <aside class="info-card panel">
+        <p class="eyebrow">Field note</p>
+        <h2 id="infoTitle">Southern Ocean flight corridor</h2>
+        <p id="infoBody">
+          Click the scene to lock mouse look, then fly with WASD and use Space / Shift for vertical glide.
+          Toggle the analysis layer to reveal glowing ocean zones, ice-loss comparisons, and ecological hotspots.
+        </p>
+        <dl class="info-stats">
+          <div>
+            <dt>Mode</dt>
+            <dd id="infoMode">Wide scenic flyover</dd>
+          </div>
+          <div>
+            <dt>Overlay</dt>
+            <dd id="infoOverlay">Scientific layer active</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
